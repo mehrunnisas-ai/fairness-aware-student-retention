@@ -85,10 +85,6 @@ Predictive learning analytics are increasingly used in higher education to flag 
 </section>
 
 
-<br>• Demographic & Financial Disparities: Attrition varies substantially by enrollment age (mean age 26.1 years for dropouts vs. 21.8 years for graduates), gender (45.1% male dropout rate vs. 25.1% female dropout rate), and tuition payment standing (r = 0.32 with persistence).
-<br>• Ambiguity of the Intermediate Enrolled Class: Even after hyperparameter tuning, recall on currently Enrolled students remains low (0.37), demonstrating that static administrative records cannot reliably separate temporary academic hesitation from imminent disengagement without fine-grained temporal and behavioral signals.
-
-
 Citation:
 
 <br> If you use this code or reference the findings in your research, please cite:
