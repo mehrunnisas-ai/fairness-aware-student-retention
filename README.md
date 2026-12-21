@@ -33,10 +33,10 @@ Citation
 
 If you use this code or reference the findings in your research, please cite:
 bibtex
-@misc{shaikh2026retention,
-  author       = {Shaikh, Mehrunnisa Salim},
-  title        = {Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention},
-  year         = {2026},
-  howpublished = {Preprint},
-  note         = {School of Computing and Engineering, University of West London}
+/n @misc{shaikh2026retention,
+/n author       = {Shaikh, Mehrunnisa Salim},
+/n  title        = {Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention},
+/n  year         = {2026},
+/n  howpublished = {Preprint},
+/n  note         = {School of Computing and Engineering, University of West London}
 }
