@@ -1,0 +1,5 @@
+Protected_Attribute,Subgroup,N_Test,Base_Dropout_Rate,Flagged_Selection_Rate,True_Positive_Rate_Recall,False_Positive_Rate
+Gender,0,869,0.2497,0.2382,0.7327,0.0736
+Gender,1,459,0.4575,0.4379,0.7905,0.1406
+Age_Group,Mature (>22),432,0.5093,0.5093,0.8591,0.1462
+Age_Group,Traditional (<=22),896,0.231,0.2098,0.657,0.0755
