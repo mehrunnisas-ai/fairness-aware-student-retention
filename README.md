@@ -87,12 +87,29 @@ Predictive learning analytics are increasingly used in higher education to flag 
 
 Citation:
 
-<br> If you use this code or reference the findings in your research, please cite:
-bibtex
-<br> @misc{shaikh2026retention,
-<br> author       = {Shaikh, Mehrunnisa Salim},
-<br>  title        = {Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention},
-<br> year         = {2026},
-<br>  howpublished = {Preprint},
-<br>  note         = {School of Computing and Engineering, University of West London}
-}
+<section id="citation" style="font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 900px; margin: 20px auto; color: #1f2937;">
+  <h2 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 12px; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px;">
+    Citation
+  </h2>
+
+  <p style="font-size: 0.94rem; margin-bottom: 12px;">
+    If you use this code or reference the findings in your research, please cite:
+  </p>
+
+  <div style="background-color: #f9fafb; border-left: 4px solid #111827; padding: 12px 16px; margin-bottom: 14px; font-size: 0.92rem; line-height: 1.5;">
+    <strong>APA Format:</strong><br />
+    Shaikh, M. S. (2026). <em>Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention</em> [Preprint]. School of Computing and Engineering, University of West London.
+  </div>
+
+  <div style="font-size: 0.92rem; font-weight: 600; margin-bottom: 6px;">
+    BibTeX:
+  </div>
+  <pre style="background-color: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 6px; padding: 14px; overflow-x: auto; font-family: 'Courier New', Courier, monospace; font-size: 0.88rem; line-height: 1.45; color: #111827; margin: 0;"><code>@misc{shaikh2026retention,
+  author       = {Shaikh, Mehrunnisa Salim},
+  title        = {Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention},
+  year         = {2026},
+  howpublished = {Preprint},
+  note         = {School of Computing and Engineering, University of West London}
+}</code></pre>
+</section>
+
