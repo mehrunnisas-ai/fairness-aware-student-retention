@@ -16,27 +16,27 @@ Key Empirical Findings
 
 
 Model Configuration	Overall Accuracy	Dropout Precision	Dropout Recall	Dropout F1	Enrolled Recall	Graduate F1
-Baseline Random Forest
+<br>Baseline Random Forest
 	62.3%	0.66	0.63	0.64	0.19	0.72
-Baseline Logistic Regression
+<br>Baseline Logistic Regression
 	64.9%	0.77	0.56	0.65	0.01	0.74
-Tuned Logistic Regression (L1, C=1.0)
+<br>Tuned Logistic Regression (L1, C=1.0)
 	76.7%	0.81	0.77	0.79	0.28	0.85
-Tuned Random Forest (n_estimators=50, max_depth=10, entropy)
+<br>Tuned Random Forest (n_estimators=50, max_depth=10, entropy)
 	78.0%	0.82	0.78	0.80	0.37	0.86
 
-• Demographic & Financial Disparities: Attrition varies substantially by enrollment age (mean age 26.1 years for dropouts vs. 21.8 years for graduates), gender (45.1% male dropout rate vs. 25.1% female dropout rate), and tuition payment standing (r = 0.32 with persistence).
-• Ambiguity of the Intermediate Enrolled Class: Even after hyperparameter tuning, recall on currently Enrolled students remains low (0.37), demonstrating that static administrative records cannot reliably separate temporary academic hesitation from imminent disengagement without fine-grained temporal and behavioral signals.
+<br>• Demographic & Financial Disparities: Attrition varies substantially by enrollment age (mean age 26.1 years for dropouts vs. 21.8 years for graduates), gender (45.1% male dropout rate vs. 25.1% female dropout rate), and tuition payment standing (r = 0.32 with persistence).
+<br>• Ambiguity of the Intermediate Enrolled Class: Even after hyperparameter tuning, recall on currently Enrolled students remains low (0.37), demonstrating that static administrative records cannot reliably separate temporary academic hesitation from imminent disengagement without fine-grained temporal and behavioral signals.
 
 
-Citation
+Citation:
 
-If you use this code or reference the findings in your research, please cite:
+<br> If you use this code or reference the findings in your research, please cite:
 bibtex
-/n @misc{shaikh2026retention,
-/n author       = {Shaikh, Mehrunnisa Salim},
-/n  title        = {Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention},
-/n  year         = {2026},
-/n  howpublished = {Preprint},
-/n  note         = {School of Computing and Engineering, University of West London}
+<br> @misc{shaikh2026retention,
+<br> author       = {Shaikh, Mehrunnisa Salim},
+<br>  title        = {Demographic Disparities and Fairness-Aware Predictive Modeling in Higher Education Student Retention},
+<br> year         = {2026},
+<br>  howpublished = {Preprint},
+<br>  note         = {School of Computing and Engineering, University of West London}
 }
